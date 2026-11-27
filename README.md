@@ -1,22 +1,15 @@
-Foreign Direct Investment (FDI) Trends Analysis
-Project Overview
-This project conducts a comprehensive analysis of Foreign Direct Investment (FDI) trends across various countries and regions from 1991 to 2019. Utilizing a dataset that includes yearly FDI amounts for multiple countries, the analysis aims to uncover patterns, peak investment periods, and regional investment dynamics.
+# Foreign Direct Investment, 1991 to 2019: descriptive analysis
 
-Key Features
-Data Reshaping: Transform raw FDI data to facilitate year-over-year trend analysis.
-Descriptive Statistics: Quantitative analysis to describe data features, focusing on regional categorization and FDI progression over years.
-Data Visualization: Utilize plots to visually represent FDI trends across regions and top investing countries.
-Tools Used
-Google Colab: For executing Python code and rendering visualizations seamlessly in a cloud-based environment.
-Pandas: For data manipulation and analysis.
-Matplotlib and Seaborn: For creating static, interactive, and aesthetically pleasing visualizations.
-Data
-The dataset includes the following key columns:
+Notebook: `FDI_Descriptive_Analysis.ipynb`. Data: yearly FDI inflows per country in millions USD plus a region label.
 
-Country: Name of the country.
-1991 to 2019: Columns for each year showing FDI amounts in millions USD.
-Region: Geographical region of each country.
-Visualizations
-Line plots to depict FDI trends over years for top countries and by regions.
-Pie charts to show regional distribution of investment.
-Custom visualizations to highlight specific insights such as peak investment years.
+## Steps
+
+1. Missing values: columns with more than half missing are dropped, the rest imputed.
+2. The wide year columns are reshaped to long format; monthly values are aggregated to years.
+3. Top-5 recipient countries over time, regional totals and shares (line plots and pie charts), peak years per region.
+
+## Takeaway
+
+Total FDI in the sample declines over the period, with Russia showing one of the steepest drops; the regional split shifts towards Asia.
+
+Stack: pandas, NumPy, matplotlib, seaborn.
